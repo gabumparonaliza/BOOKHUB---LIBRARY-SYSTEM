@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse the BookHub catalog and manage your library loans."
+    />
+    <title>BookHub</title>
+    <link rel="icon" href="./bookhub.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- The header and footer frame the routed views rendered by app.js. -->
+    <header>
+      <div class="frame mast">
+        <a class="brand" href="#home"
+          ><img
+            class="brand-mark"
+            src="./bookhub.svg"
+            width="36"
+            height="36"
+            alt=""
+          />BookHub</a
+        >
+        <nav id="nav" aria-label="Main navigation"></nav>
+      </div>
+    </header>
+    <!-- JavaScript fills this area with the page selected by the URL. -->
+    <main id="main"></main>
+    <footer>
+      <div class="frame">
+        <span>BookHub © <span id="year"></span></span>
+      </div>
+    </footer>
+    <!-- Shared feedback and modal containers are reused across pages. -->
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
